@@ -1,6 +1,12 @@
 # 👋 Hi, I'm Anthoni Campos
 
-Backend Software Engineer and Electrical Engineering student (Computer Engineering focus) at UFES (Federal University of Espírito Santo). I am driven by transforming complex business logic into efficient, resilient, and data-driven distributed systems.
+**Backend Software Engineer** focused on distributed systems, high-throughput APIs and applied AI.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-anthoni--campos.vercel.app-000?style=for-the-badge&logo=vercel&logoColor=white)](https://anthoni-campos.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anthonicampos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthonicampos)
+[![Email](https://img.shields.io/badge/Email-anthonithomes%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anthonithomes@gmail.com)
+
+Electrical Engineering student (Computer Engineering focus) at UFES (Federal University of Espírito Santo). I am driven by transforming complex business logic into efficient, resilient, and data-driven distributed systems.
 
 Currently, I work developing backend solutions in production environments, designing API integrations, automating operational processes, and building high-scale architectures using **Node.js, NestJS, TypeScript, and Python**.
 
@@ -31,43 +37,42 @@ Engine designed to solve real-world payment gateway concurrency challenges, prev
 
 ---
 
-### 🧠 My Second Brain Hub
-**Modular platform for personal productivity, finances, routines, and task management.**  
-A centralized, highly scalable ecosystem built to manage everyday operations. Features separated domain modules (financial tracking, training routines) unified under a single robust architecture.
-- **Tech Stack:** TypeScript, Node.js.
-- [🔗 View Repository](https://github.com/Campos1911/my-second-brain)
+### 🧠 Second Brain Hub
+**Modular platform for personal productivity, finances, workouts, nutrition, and task management.**  
+A full-stack ecosystem with separated domain modules unified under a single robust architecture: recurring financial transactions, active workout sessions with progression charts, and task prioritization.
+- **Tech Stack:** NestJS, TypeScript, Prisma, PostgreSQL, Next.js, React Query, Zustand, Docker, GitHub Actions.
+- [🔗 View Repository](https://github.com/Campos1911/my-second-brain-backend) · [🚀 Live Demo](https://my-second-brain-frontend.vercel.app)
 
 ---
 
-### 🏋️ Train Tracker (GymTrack)
-**A data-driven solution to track real strength evolution at the gym.**  
-A structured Full Stack monorepo that manages active training plans, logs sessions in real-time, and tracks load progression history.
-- **Tech Stack:** NestJS (Fastify), Prisma, SQLite, Next.js, TailwindCSS, React Query.
-- **Key Feature:** Implementation of "Active Plan" logic and structured session versioning.
-- [🔗 View Repository](https://github.com/Campos1911/train_tracker)
+### 🤖 Enterprise NestJS Backend + MCP Server
+**Production-grade REST API with an integrated Model Context Protocol server for AI agents.**
+Exposes business logic to Claude Desktop, Cursor and Windsurf over stdio, with strict multi-tenant isolation, JWT authentication, rate limiting, sanitization and an automated security E2E suite.
+- **Tech Stack:** NestJS 12, Node.js 24, TypeScript, Prisma 7, SQLite, MCP SDK, Zod, Docker.
+- [🔗 View Repository](https://github.com/Campos1911/mcp-backend)
 
 ---
 
-### 🤖 Smart Lead Triage API
-**Intelligent backend system for unstructured data processing.**  
-Developed an API that transforms raw data into structured business insights using RAG pipelines and AI models, designed with a focus on resilience and scalable architecture.
-- **Tech Stack:** NestJS, Prisma, Google Gemini AI, TypeScript.
-- [🔗 View Repository](https://github.com/Campos1911/smartLeadTriage)
+### 📍 Rotas Vix — Geolocation & Community API
+**Collaborative map API for temporary events, points of interest and urban routes.**
+Passwordless OTP authentication over HTTP-only cookies, geospatial radius search with the Haversine formula, community voting/moderation, and OpenAPI documentation.
+- **Tech Stack:** NestJS, TypeScript, Prisma, SQLite, Nodemailer, Swagger.
+- [🔗 View Repository](https://github.com/Campos1911/rotas-vix-backend)
 
 ---
 
-### ⚙️ Scalable NestJS Boilerplate
-**Production-ready template focusing on background jobs and security.**  
-A complete NestJS architecture template featuring robust queue implementation for asynchronous processing and secure authentication flows.
-- **Tech Stack:** NestJS, TypeScript, Message Brokers.
-- [🔗 View Repository](https://github.com/Campos1911/templateNestJS)
+### 🛡️ ARP MITM Lab
+**Educational ARP spoofing / Man-in-the-Middle lab built on raw sockets.**  
+Ethernet and ARP frames are assembled byte by byte in Python (no Scapy), with an isolated Docker bridge, automatic ARP table restoration, and full technical documentation.
+- **Tech Stack:** Python, `AF_PACKET` raw sockets, Docker, tcpdump.
+- [🔗 View Repository](https://github.com/Campos1911/arp-mitm-lab)
 
 ---
 
 ## 💻 Other Repositories of Interest
-- **[Personal Financial API](https://github.com/Campos1911/financeiroPessoalBackend):** Backend system to manage financial operations, tracking income, expenses, and budgets.
-- **[tratamentoAulasTc](https://github.com/Campos1911/tratamentoAulasTc):** Python data validation scripts to verify database integrity and reconcile non-matching records.
-- **[Data Structures (UFES)](https://github.com/Campos1911/estruturaDeDados):** Foundation of algorithmic thinking and memory management, featuring C implementations developed during Engineering school.
+- **[Smart Lead Triage API](https://github.com/Campos1911/smart-lead-triage-backend):** NestJS + Google Gemini API that turns unstructured leads into structured business insights.
+- **[Scalable NestJS Boilerplate](https://github.com/Campos1911/template-nest-js-backend):** API + worker template with queues, JWT authentication and background email processing.
+- **[Portfolio Website](https://github.com/Campos1911/anthoni-campos-frontend):** Source code of my personal portfolio — [live here](https://anthoni-campos.vercel.app).
 
 ---
 
