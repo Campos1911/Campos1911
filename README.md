@@ -70,6 +70,7 @@ Ethernet and ARP frames are assembled byte by byte in Python (no Scapy), with an
 ---
 
 ## 💻 Other Repositories of Interest
+- **[MCP Weather Server (study project)](https://github.com/Campos1911/mcp-clima-exemplo):** Reference MCP server in TypeScript to learn the protocol hands-on (Tools, Resources, Prompts), with stdio/HTTP Streamable transports, JSON-RPC validation, cache/timeout, offline fixtures and 107 tests (spec + TDD).
 - **[Smart Lead Triage API](https://github.com/Campos1911/smart-lead-triage-backend):** NestJS + Google Gemini API that turns unstructured leads into structured business insights.
 - **[Scalable NestJS Boilerplate](https://github.com/Campos1911/template-nest-js-backend):** API + worker template with queues, JWT authentication and background email processing.
 - **[Portfolio Website](https://github.com/Campos1911/anthoni-campos-frontend):** Source code of my personal portfolio — [live here](https://anthoni-campos.vercel.app).
